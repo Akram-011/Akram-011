@@ -1,22 +1,56 @@
 # 👋 Hi there, I'm Muhammad Akram
 
-I'm a Software Engineering student passionate about coding, creativity, and exploring tools like Blender. Here's a bit about me:
+I'm a Software Engineering student passionate about coding, creativity, and exploring tools like Blender. I love building things, solving problems, and sharing my journey with the tech community.
+
+---
+
+## 🎯 About Me
 
 🎓 **Software Engineering Student**  
 💻 **C & C++ Programmer**  
 📱 **Flutter Enthusiast**  
 🎨 **Blender Beginner**  
-🚀 Building projects, learning fast, and sharing my journey
+🧠 **Problem Solver & Fast Learner**  
+🔧 **PowerShell Scripter with GUI Design Skills**
 
 ---
+
 ## 📌 Projects
 
 - 🔢 **C Language Calculator (.exe)**
 - 📱 **Flutter Android Apps** *(in progress)*
 - 🎨 **Blender 3D Experiments**
+- 🧹 **PowerShell System Cleaner with GUI**
 
 ---
+
+## 🌱 Currently Learning
+
+- Data Structures & Algorithms (DSA)
+- Flutter mobile development
+- UI/UX design principles
+- Python & Streamlit for web apps
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**: C, C++, Dart, Python  
+**Tools**: Flutter, Android Studio, Blender, Proteus, PowerShell  
+**IDEs**: VS Code, CodeBlocks  
+**Other Skills**: Exception handling, class templates, debugging, GUI scripting
+
+---
+
 ## 📫 How to Reach Me
 
-- GitHub: [your-username]
-- LinkedIn: [your-linkedin-link]
+- GitHub: [Akram-011](https://github.com/Akram-011)
+- LinkedIn: [Your LinkedIn Link Here]
+
+---
+
+## 📊 GitHub Stats & Activity
+
+![Akram's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akram-011&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akram-011&layout=compact&theme=tokyonight)
+![Visitor Count](https://komarev.com/ghpvc/?username=Akram-011&color=blue)
