@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi there, I'm Muhammad Akram
 
-<!--
-**Akram-011/Akram-011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student passionate about coding, creativity, and exploring tools like Blender. Here's a bit about me:
 
-Here are some ideas to get you started:
+🎓 **Software Engineering Student**  
+💻 **C & C++ Programmer**  
+📱 **Flutter Enthusiast**  
+🎨 **Blender Beginner**  
+🚀 Building projects, learning fast, and sharing my journey
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## 📌 Projects
+
+- 🔢 **C Language Calculator (.exe)**
+- 📱 **Flutter Android Apps** *(in progress)*
+- 🎨 **Blender 3D Experiments**
+
+---
+## 📫 How to Reach Me
+
+- GitHub: [your-username]
+- LinkedIn: [your-linkedin-link]
