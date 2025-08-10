@@ -45,7 +45,7 @@ I'm a Software Engineering student passionate about coding, creativity, and expl
 ## 📫 How to Reach Me
 
 - GitHub: [Akram-011](https://github.com/Akram-011)
-- LinkedIn: [Your LinkedIn Link Here]
+- LinkedIn: [https://www.linkedin.com/in/muhammad-akram-675a7a379/]
 
 ---
 
