@@ -8,7 +8,7 @@ I'm a Software Engineering student passionate about coding, creativity, and expl
 
 🎓 **Software Engineering Student**  
 💻 **C & C++ Programmer**  
-📱 **Flutter Enthusiast**  
+📱 **Flutter Learner**  
 🎨 **Blender Beginner**  
 🧠 **Problem Solver & Fast Learner**  
 🔧 **PowerShell Scripter with GUI Design Skills**
@@ -28,6 +28,7 @@ I'm a Software Engineering student passionate about coding, creativity, and expl
 
 - Data Structures & Algorithms (DSA)
 - Flutter mobile development
+- Cloud Computing
 - UI/UX design principles
 - Python & Streamlit for web apps
 
@@ -36,14 +37,14 @@ I'm a Software Engineering student passionate about coding, creativity, and expl
 ## 🛠️ Tech Stack
 
 **Languages**: C, C++, Dart, Python  
-**Tools**: Flutter, Android Studio, Blender, Proteus, PowerShell  
+**Tools**: Flutter, Android Studio, Blender, Proteus, Cisco Packet tracer, PowerShell  
 **IDEs**: VS Code, CodeBlocks  
-**Other Skills**: Exception handling, class templates, debugging, GUI scripting
+**Other Skills**: Exception handling, Excel-Based Data Management, debugging, GUI scripting
 
 ---
 
 ## 📫 How to Reach Me
-
+- Email: [m.akram8370@gmail.com]
 - GitHub: [Akram-011](https://github.com/Akram-011)
 - LinkedIn: [https://www.linkedin.com/in/muhammad-akram-675a7a379/]
 
